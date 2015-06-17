@@ -44,7 +44,6 @@ I'll show one more example here dealing with new functionality available in **v1
 This shows a list of generic **Struples** (structure tuples) that has fields for all intrinsic data types (except Boolean, which I may add later). There is nothing much to say about this except that it works and is handy as a template for creating strongly-typed custom codec methods for your own complex data types.
 
 ## Finally
-Be sure to visit the *[Documentation]* wiki pages, and look over the docs included in the solution folder. The docs include discussion of *[Architecture]* and *[Usage]*, as well as extensive *[Performance]* results to sift through. And, of course, you can play around with the actual tests in *Visual Studio*.
+Be sure to visit the **[Documentation]** wiki pages, and look over the docs included in the solution folder. The docs include discussion of **[Architecture]** and **[Usage]**, as well as extensive **[Performance]** results to sift through. And, of course, you can play around with the actual tests in **Visual Studio**.
 
-_*NOTE:* The output of a performance test is best viewed in *NUnit* or *Resharper*. They don't format very well in the default VS display._
-
+**NOTE:** Performance test output is best viewed in **NUnit** or **Resharper** runners. The default **MSTest** display is bad.
